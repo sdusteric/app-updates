@@ -10,7 +10,7 @@ Set all of these in the app's Info.plist:
 - `SUPublicEDKey`: `PMaW+8sZRzOkfIwy1KBGk0CHTVoN49FE9o8gUlNGdZc=`
 - `SUEnableAutomaticChecks`: true
 - `SUAutomaticallyUpdate`: true
-- `SUScheduledCheckInterval`: 86400
+- `SUScheduledCheckInterval`: 86400 (Kalos uses 3600)
 - `LSMinimumSystemVersion`, `CFBundleIdentifier`
 - `CFBundleShortVersionString`: read from the repo's `VERSION` file (semver)
 - `CFBundleVersion`: UTC build time `YYYYMMDDHHMM`, generated at build time so it always increases
