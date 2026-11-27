@@ -6,6 +6,30 @@
     <description>Updates for snap</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.0</title>
+      <pubDate>Fri, 27 Nov 2026 22:47:20 +0000</pubDate>
+      <sparkle:version>202611272246</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Capture Scrolling Area: pick an area, scroll it, and get one tall image. It needs no extra permission.</li>
+<li>Space switches the capture overlay to window mode and highlights the window under the pointer.</li>
+<li>The capture overlay now sits above other apps' menus, the menu bar and the Dock, and an open menu or popup stays open so you can capture it.</li>
+<li>Screenshots freeze the screen sooner, so a menu or a video has no time to change first.</li>
+<li>Capture shortcuts work while Still's menu is open.</li>
+<li>A shorter menu, with the last capture's actions in one Last Capture submenu, and quieter Settings.</li>
+<li>Copy, paste, select all and undo work in text fields, and ⌘W closes windows.</li>
+<li>Window mode picks the window under the pointer instead of the Dock.</li>
+<li>The magnifier is off by default. Turn it on in Settings &gt; Capture.</li>
+<li>The crosshair lines are gone. The system pointer is the only pointer.</li>
+<li>A card under a resting pointer no longer takes your typing, and shortcuts come back after you click away from a shortcut field.</li>
+<li>A recording that can't start now says why, and Save As and Background keep your annotations.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/still/releases/download/v0.2.0/Still-0.2.0-202611272246.zip" length="5030365" type="application/octet-stream" sparkle:edSignature="VGp9YBHfcHvr1UFWC0p46l8IHF7ox2Ho6JfpLPJzGaz+5sFrStPRE67OJGl4FJUZ0nNb6vXgvCvU9D3WkO8yCQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Wed, 18 Nov 2026 07:17:17 +0000</pubDate>
       <sparkle:version>202611180716</sparkle:version>
