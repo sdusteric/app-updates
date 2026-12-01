@@ -6,6 +6,20 @@
     <description>Updates for tidy</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Tue, 01 Dec 2026 17:16:17 +0000</pubDate>
+      <sparkle:version>202612011713</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li>Added Review cleanup rules in AI models for MLX (<code>.cache/mlx</code>), PyTorch (<code>.cache/torch</code>), vLLM (<code>.cache/vllm</code>), and Keras (<code>.keras/models</code>).</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/tidy/releases/download/v0.1.2/Tidy-0.1.2-202612011713.zip" length="8675093" type="application/octet-stream" sparkle:edSignature="E9C1jAJ7hPkZiRhkC6nw/wyD4xALlWkSpf2PKl7yGUupIQEoQ7dQ59+dzbjMvMq12r43gaG85Ng8qryaXUFCAA=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Wed, 18 Nov 2026 07:31:08 +0000</pubDate>
       <sparkle:version>202611180728</sparkle:version>
