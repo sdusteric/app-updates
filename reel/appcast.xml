@@ -6,6 +6,20 @@
     <description>Updates for reel</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Tue, 01 Dec 2026 17:20:44 +0000</pubDate>
+      <sparkle:version>202612011720</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li>Added subtitle cue search (<code>SubtitleSearch</code> and <code>PlayerEngine.subtitleCues()</code>) and <code>reelctl subs --search &lt;query&gt;</code> for finding matching subtitle lines and timestamps.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/reel/releases/download/v0.1.2/Reel-0.1.2-202612011720.zip" length="8220222" type="application/octet-stream" sparkle:edSignature="0+mP1Dm3cin/F9Nz9ybFk2tac85i7tKAqw83/+sCnvVwdL0fMpm+kQg5Al3q+CCUA9rjv7HkE0wSDDjMkFGrDw=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Wed, 18 Nov 2026 07:14:22 +0000</pubDate>
       <sparkle:version>202611180713</sparkle:version>
