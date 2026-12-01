@@ -6,6 +6,20 @@
     <description>Updates for snap</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.1</title>
+      <pubDate>Tue, 01 Dec 2026 17:08:35 +0000</pubDate>
+      <sparkle:version>202612011707</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li>One-click <strong>Redact Secrets</strong> in Annotate: detects API keys, tokens, JWTs, and private key blocks in the screenshot and covers unredacted ones with Black-out in a single undoable step.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/still/releases/download/v0.2.1/Still-0.2.1-202612011707.zip" length="5049462" type="application/octet-stream" sparkle:edSignature="KHegwUlX/dHCE7duMGhxskbPvbHN2BePRFAlOXObAHMEjPcR5ti89RtA+NEuhL+aUkKqqhed30/mFIOWB1ZdDA=="/>
+    </item>
+    <item>
       <title>Version 0.2.0</title>
       <pubDate>Fri, 27 Nov 2026 22:47:20 +0000</pubDate>
       <sparkle:version>202611272246</sparkle:version>
