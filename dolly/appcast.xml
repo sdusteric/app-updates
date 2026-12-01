@@ -6,6 +6,20 @@
     <description>Updates for dolly</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Tue, 01 Dec 2026 17:11:13 +0000</pubDate>
+      <sparkle:version>202612011710</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Speed up idle stretches</strong> in the timeline footer: detects pauses of 2 seconds or more with no clicks, captions, zooms, or pointer movement and adds 4x speed regions in a single undoable step.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/dolly/releases/download/v0.1.2/Dolly-0.1.2-202612011710.zip" length="2968144" type="application/octet-stream" sparkle:edSignature="fYCNjtnJ8T+aeWF9cwJ8LyFkSbMpnt+QbGzohF1HccOotrdSRTaCngBMGV10EAebOxvKh8LdP0pDHM9WYjA+DA=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Wed, 18 Nov 2026 07:10:22 +0000</pubDate>
       <sparkle:version>202611180709</sparkle:version>
