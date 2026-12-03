@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>haul</title>
+    <link>https://sdusteric.github.io/app-updates/haul/appcast.xml</link>
+    <description>Updates for haul</description>
+    <language>en</language>
+    <item>
+      <title>Version 0.1.1</title>
+      <pubDate>Thu, 03 Dec 2026 07:29:48 +0000</pubDate>
+      <sparkle:version>202612030728</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/haul-v0.1.1-202612030728/Haul-0.1.1-202612030728.zip" length="13566342" type="application/octet-stream" sparkle:edSignature="iVXfNQwnDhy19h70y7BIS1qbXvIUdRg6bJtRgrPjfIAqzO35semckae1gMqqqrNp89wbaPANx+dX1fQVomodBA=="/>
+    </item>
+  </channel>
+</rss>
