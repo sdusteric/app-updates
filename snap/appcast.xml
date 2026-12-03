@@ -6,6 +6,14 @@
     <description>Updates for snap</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.2</title>
+      <pubDate>Thu, 03 Dec 2026 06:54:47 +0000</pubDate>
+      <sparkle:version>202612030654</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/sdusteric/still/releases/download/v0.2.2/Still-0.2.2-202612030654.zip" length="5075566" type="application/octet-stream" sparkle:edSignature="Zg+Y7tsQhSEmANjseJ293PIChSHk9aC/jfqH6bWz73Px8zi7Mv4lGCvID92Gve26DT1UsQYmluQwnLcLoO3gBA=="/>
+    </item>
+    <item>
       <title>Version 0.2.1</title>
       <pubDate>Tue, 01 Dec 2026 17:08:35 +0000</pubDate>
       <sparkle:version>202612011707</sparkle:version>
