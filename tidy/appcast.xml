@@ -6,6 +6,14 @@
     <description>Updates for tidy</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.3</title>
+      <pubDate>Thu, 03 Dec 2026 07:08:05 +0000</pubDate>
+      <sparkle:version>202612030707</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/sdusteric/tidy/releases/download/v0.1.3/Tidy-0.1.3-202612030707.zip" length="8679527" type="application/octet-stream" sparkle:edSignature="cDKgtnmTbNU/UlaTi/GNKNUV7aoXvlVkt8t/8xvTesVX1qrtrnEGDIumc3dJOhNeECQTwdEdA3MNDcgvFihbCA=="/>
+    </item>
+    <item>
       <title>Version 0.1.2</title>
       <pubDate>Tue, 01 Dec 2026 17:16:17 +0000</pubDate>
       <sparkle:version>202612011713</sparkle:version>
