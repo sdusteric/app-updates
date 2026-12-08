@@ -6,6 +6,23 @@
     <description>Updates for haul</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Tue, 08 Dec 2026 08:17:26 +0000</pubDate>
+      <sparkle:version>202612080814</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Haul 0.1.2</h3>
+<ul>
+<li>Clean up downloaded video filenames automatically across yt-dlp pages, Chrome stream finder captures, and direct video links (stripping site suffixes, video IDs, hashtags, promo tags, and scene release tags).</li>
+<li>Download Chinese and English <code>.srt</code> subtitle sidecars best-effort after yt-dlp video downloads finish so Reel discovers and uses them automatically, and keep sidecars paired during season moves, renames, and Move Files to Trash.</li>
+<li>Add inline <code>Rename...</code> (with a 1-click <code>Clean</code> suggestion) to video rows and <code>haulctl rename ID NAME</code>.</li>
+<li>Harden SHA-256 verification parsing, media extension matching for Open in Reel, and child process cleanup.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/haul-v0.1.2-202612080814/Haul-0.1.2-202612080814.zip" length="13622258" type="application/octet-stream" sparkle:edSignature="DpdvphWJqagcKKiIp8g4KyhVxT8rmTwAsF2hhi11z6x8slkbf0IzmilUPPtV347fNcLLU4Xzfofe13RK1A+zBw=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Thu, 03 Dec 2026 07:29:48 +0000</pubDate>
       <sparkle:version>202612030728</sparkle:version>
