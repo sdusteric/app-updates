@@ -6,6 +6,21 @@
     <description>Updates for shelf</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.1</title>
+      <pubDate>Wed, 09 Dec 2026 00:53:31 +0000</pubDate>
+      <sparkle:version>202612090052</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Shelf 0.1.1</h3>
+<ul>
+<li>Treat aged app-specific freshness timestamps (<code>last_check_at</code>, <code>exported_at</code>) as stale in status reports and skip live lines when not fresh.</li>
+<li>Reject <code>--status-dir</code> pointing to a regular file in <code>shelfctl status</code> and simplify batch update filtering.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/shelf-v0.1.1-202612090052/Shelf-0.1.1-202612090052.zip" length="2222363" type="application/octet-stream" sparkle:edSignature="sMT7JmMZgYounXjlgC3OlFCz+VRMjg+0OaUdl4jNqOUCETD9FoAv/MD0cJtzFpsLPTWF9MQ91/IbE+/cEzCRCA=="/>
+    </item>
+    <item>
       <title>Version 0.1.0</title>
       <pubDate>Thu, 03 Dec 2026 07:15:50 +0000</pubDate>
       <sparkle:version>202612030715</sparkle:version>
