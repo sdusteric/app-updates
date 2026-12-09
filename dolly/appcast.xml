@@ -6,6 +6,21 @@
     <description>Updates for dolly</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.3</title>
+      <pubDate>Wed, 09 Dec 2026 01:02:36 +0000</pubDate>
+      <sparkle:version>202612090101</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Dolly 0.1.3</h3>
+<ul>
+<li>Add timed privacy blur redactions, auto-speed idle detection, and tall-aspect auto-reframe.</li>
+<li>Guard all redaction time, delta, rect, and blur inputs against non-finite values, clamp oversized moves inside trim bounds, add timeline blur jump and start-time nudge controls, and track slow continuous pointer motion accurately during idle detection.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/dolly/releases/download/v0.1.3/Dolly-0.1.3-202612090101.zip" length="3025322" type="application/octet-stream" sparkle:edSignature="bFL+t6VXA3arYQGtkQj9cjKMxNjJF8OVMiazlZ6r84S/UWW/xNxEpCtOg3Y8hbv+kGAQqtN4excj0xbwng7+Bw=="/>
+    </item>
+    <item>
       <title>Version 0.1.2</title>
       <pubDate>Tue, 01 Dec 2026 17:11:13 +0000</pubDate>
       <sparkle:version>202612011710</sparkle:version>
