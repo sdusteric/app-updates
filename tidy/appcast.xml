@@ -6,6 +6,21 @@
     <description>Updates for tidy</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.4</title>
+      <pubDate>Wed, 09 Dec 2026 00:50:10 +0000</pubDate>
+      <sparkle:version>202612090047</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Tidy 0.1.4</h3>
+<ul>
+<li>Fix APFS clone and hardlink cluster accounting in the duplicate scanner so distinct clone clusters report accurate reclaimable bytes.</li>
+<li>Allow <code>.</code> and <code>./sub</code> paths in duplicate scans, exclude Tidy's own data/cache/log directories, reject unknown flags in <code>tidyctl duplicates</code>, and read <code>growth.jsonl</code> once per growth check.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/tidy/releases/download/v0.1.4/Tidy-0.1.4-202612090047.zip" length="8679099" type="application/octet-stream" sparkle:edSignature="vd2ar66Q0PptEA3Tv0ZQykZE6HphrszYEnhozp8OeksO51JnDct0a37nlV1RFs1zfxXI+TbLzjrJxUdEBTlkDw=="/>
+    </item>
+    <item>
       <title>Version 0.1.3</title>
       <pubDate>Thu, 03 Dec 2026 07:08:05 +0000</pubDate>
       <sparkle:version>202612030707</sparkle:version>
