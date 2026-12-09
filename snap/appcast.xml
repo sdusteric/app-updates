@@ -6,6 +6,22 @@
     <description>Updates for snap</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.3</title>
+      <pubDate>Wed, 09 Dec 2026 00:44:45 +0000</pubDate>
+      <sparkle:version>202612090044</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Still 0.2.3</h3>
+<ul>
+<li>Prevent Secret Redaction scans of <code>originalURL</code> from overwriting the edited item's cached <code>ocr.json</code>, filter secrets to the active crop rect, commit active text editing before redacting, and reduce false positives on Unix paths and code identifiers.</li>
+<li>Keep QR payloads alongside OCR text, bound box coordinates and indent ratios in Structured OCR, and tighten table and indented-code detection.</li>
+<li>Pick the maximal overlap on periodic repeating stripes in Vertical Stitch, reject unknown <code>snapctl stitch</code> flags, and guard broken symlinks at <code>--out</code>.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/still/releases/download/v0.2.3/Still-0.2.3-202612090044.zip" length="5079259" type="application/octet-stream" sparkle:edSignature="9onxt6igwDoGEHaW3n+36YAui+gtEwn2SR/xHviGfRUkYN2dVoJk7QnBhM24gt3iAhseDvSGdhQsZYqrJmptDA=="/>
+    </item>
+    <item>
       <title>Version 0.2.2</title>
       <pubDate>Thu, 03 Dec 2026 06:54:47 +0000</pubDate>
       <sparkle:version>202612030654</sparkle:version>
