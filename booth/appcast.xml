@@ -6,6 +6,21 @@
     <description>Updates for booth</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.1</title>
+      <pubDate>Wed, 09 Dec 2026 05:09:11 +0000</pubDate>
+      <sparkle:version>202612090508</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Booth 0.1.1</h3>
+<ul>
+<li>Add one-click transcript cleanup (<code>TranscriptEditDetector</code>) to remove filler words, stutters, and retakes.</li>
+<li>Guard non-finite, negative-offset, and overflow ranges in transcript proposals, skip multitrack cuts that overlap another speaker, tighten retake matching so split sentences and distinct openers stay intact, and respect track filters in pending proposals.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/booth-v0.1.1-202612090508/Booth-0.1.1-202612090508.zip" length="6973349" type="application/octet-stream" sparkle:edSignature="/b1UdpFczb3pACK6+IrlEzwo2Uo5zQhifx1UP16nE02v9jCWktyicfCef+MCvG+cFb46eVlPLU3M1/SNJwbFBw=="/>
+    </item>
+    <item>
       <title>Version 0.1.0</title>
       <pubDate>Wed, 18 Nov 2026 07:26:56 +0000</pubDate>
       <sparkle:version>202611180726</sparkle:version>
