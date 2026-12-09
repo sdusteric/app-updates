@@ -6,6 +6,22 @@
     <description>Updates for reel</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.4</title>
+      <pubDate>Wed, 09 Dec 2026 00:41:48 +0000</pubDate>
+      <sparkle:version>202612090041</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Reel 0.1.4</h3>
+<ul>
+<li>Auto-discover per-video subtitle packs in <code>Subs/&lt;VideoStem&gt;/</code> and <code>Subtitles/&lt;VideoStem&gt;/</code> (parsing full language names, Simplified/Traditional scripts, SDH/forced flags, and BCP-47 tags).</li>
+<li>Auto-select unlabeled external sidecars (<code>Movie.srt</code>) when no Chinese or English subtitle track matches.</li>
+<li>Harden lossless A-B clip export (reject out-of-bounds ranges, bound CLI timestamps, clean up cancelled exports, and guard concurrent file switches) and subtitle search (reload cues on track/delay change, close cleanly in Mini Player, and restore focus on close).</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/reel/releases/download/v0.1.4/Reel-0.1.4-202612090041.zip" length="8279157" type="application/octet-stream" sparkle:edSignature="/Uyi/mq/N/HwLt3kJ24/cN/K4xK2cg4c4btlEqsk8Zo/FBVl/mnT6hG92ednOjgQEaJbUMjvmrD40Y5oyhNnAQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.3</title>
       <pubDate>Thu, 03 Dec 2026 07:20:04 +0000</pubDate>
       <sparkle:version>202612030719</sparkle:version>
