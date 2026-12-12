@@ -6,6 +6,22 @@
     <description>Updates for haul</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.3</title>
+      <pubDate>Sat, 12 Dec 2026 20:20:43 +0000</pubDate>
+      <sparkle:version>202612122017</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Stamp macOS Quarantine (<code>com.apple.quarantine</code> and <code>LSFileQuarantineEnabled</code>) on all finished downloads so macOS Gatekeeper and XProtect automatically protect files on first open.</li>
+<li>Detect disguised executables mid-download (auto-pausing before placement), HTTPS-to-HTTP redirect downgrades, spoofed Unicode/double-extension file names, and executable files inside torrent metadata and <code>Choose Files…</code>.</li>
+<li>Run read-only post-download checks for ZIP/ZIP64 path traversal and hidden executables, macOS code signatures and Apple notarization (without mounting DMGs or executing binaries), and opportunistic local ClamAV (<code>clamdscan</code>) when installed.</li>
+<li>Add calm safety badges, tooltips, a native Safe-Open confirmation sheet for Caution/Danger downloads, and safety reporting in <code>haulctl list</code> and <code>haulctl verify</code>.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/haul-v0.1.3-202612122017/Haul-0.1.3-202612122017.zip" length="13705252" type="application/octet-stream" sparkle:edSignature="F6Ue3Z1iX5ct/TP/ejZ/mRRRqr77XNOLx7AxTbE2QEMFDZkDn2UgxwASpiAzopR74MeoF8YUHHo8kFxCv9lnBw=="/>
+    </item>
+    <item>
       <title>Version 0.1.2</title>
       <pubDate>Tue, 08 Dec 2026 08:17:26 +0000</pubDate>
       <sparkle:version>202612080814</sparkle:version>
