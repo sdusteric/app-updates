@@ -6,6 +6,23 @@
     <description>Updates for dolly</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.4</title>
+      <pubDate>Tue, 15 Dec 2026 22:44:00 +0000</pubDate>
+      <sparkle:version>202612152243</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What's new in Dolly 0.1.4</h3>
+<ul>
+<li>Cut and trim controls in the timeline header (<strong>Cut</strong> <code>X</code>, <strong>Trim Start</strong> <code>[</code>, <strong>Trim End</strong> <code>]</code>) and the <strong>Edit</strong> menu, with the <strong>Cut / Speed</strong> lane renamed for clarity.</li>
+<li>Import existing <code>.mov</code>, <code>.mp4</code>, or <code>.m4v</code> videos via <strong>File &gt; Import Video...</strong> (<code>⌘O</code>), the toolbar, the empty state, drag-and-drop, or Finder "Open With" to cut, trim, zoom, blur, caption, and export.</li>
+<li>Upright preview, poster, Aim mode, Export sheet, and export rendering for rotated/portrait videos (such as iPhone clips).</li>
+<li>Updated AVAssetWriter capture code and SwiftUI bindings for zero warnings on macOS 27 / Xcode 27.3.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/dolly/releases/download/v0.1.4/Dolly-0.1.4-202612152243.zip" length="3082263" type="application/octet-stream" sparkle:edSignature="gUS2NrMrvHPBcWK+oXnx2+7KbgfeaA3ovreh6BBqM8e09cQ+nN/Xlcd5mEwXHbSm8EAToSrukJf8qLX6OzCyDg=="/>
+    </item>
+    <item>
       <title>Version 0.1.3</title>
       <pubDate>Wed, 09 Dec 2026 01:02:36 +0000</pubDate>
       <sparkle:version>202612090101</sparkle:version>
