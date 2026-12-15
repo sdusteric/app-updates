@@ -29,7 +29,7 @@ github_target() {
   esac
 }
 # The command that talks to R2. Tests put a fake here.
-read -r -a WRANGLER <<<"${PUBLISH_WRANGLER:-pnpm dlx wrangler}"
+read -r -a WRANGLER <<<"${PUBLISH_WRANGLER:-pnpm dlx --allow-build=esbuild --allow-build=workerd wrangler}"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
