@@ -6,6 +6,21 @@
     <description>Updates for shelf</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Thu, 17 Dec 2026 00:23:00 +0000</pubDate>
+      <sparkle:version>202612170022</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Fix StatusWatcher stale refresh state when the panel closes.</li>
+<li>Use typographic ellipses in the status menu.</li>
+<li>Clear Xcode 27.3 and Swift 6.4 test warnings.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/shelf-v0.1.2-202612170022/Shelf-0.1.2-202612170022.zip" length="2223323" type="application/octet-stream" sparkle:edSignature="8vu+Za52kspbhWHxspW2URhVAWh4qRMi/VCXYQPV3psDyHLkz1ERP191WrdV3tfiJ+s2mU3Ud5HhvOi10Q4ZDg=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Wed, 09 Dec 2026 00:53:31 +0000</pubDate>
       <sparkle:version>202612090052</sparkle:version>
