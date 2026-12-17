@@ -6,6 +6,21 @@
     <description>Updates for dolly</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.5</title>
+      <pubDate>Thu, 17 Dec 2026 00:30:58 +0000</pubDate>
+      <sparkle:version>202612170030</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Delete selected blurs, zooms, cuts, and captions directly with Delete or Forward Delete.</li>
+<li>Upgrade editing preview with live blur/zoom/speed rendering, expandable preview (F), and click-to-play on the stage.</li>
+<li>Fix trim speed-region clamping, imported-video idle detection, panel cleanup, and disabled Export button contrast.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/dolly/releases/download/v0.1.5/Dolly-0.1.5-202612170030.zip" length="3127383" type="application/octet-stream" sparkle:edSignature="fpq1eiJhfAs//tiO7wLdcEcaT8jU85si/q6lfxjLN3kDl2L28FDPeGWSI5iOxHgBRRcEy9vsiYZj51K9B28ZBA=="/>
+    </item>
+    <item>
       <title>Version 0.1.4</title>
       <pubDate>Tue, 15 Dec 2026 22:44:00 +0000</pubDate>
       <sparkle:version>202612152243</sparkle:version>
