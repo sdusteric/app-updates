@@ -6,6 +6,22 @@
     <description>Updates for haul</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.4</title>
+      <pubDate>Thu, 17 Dec 2026 01:17:19 +0000</pubDate>
+      <sparkle:version>202612170114</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Fix macOS Gatekeeper blocking managed yt-dlp_macos while keeping quarantine stamps on downloaded files.</li>
+<li>Escalate headless Chrome immediately on Cloudflare and DDoS-Guard 403/503 challenges instead of waiting 20 s.</li>
+<li>Harden download safety, symlink verification, archive inspection, and concurrent shutdown handling.</li>
+<li>Fix Settings window bottom caption clipping and empty-state line wrapping.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/haul-v0.1.4-202612170114/Haul-0.1.4-202612170114.zip" length="13738992" type="application/octet-stream" sparkle:edSignature="niW9MhgHnq5pj0RaSloHXsNsMIOl/LnrB1rPuPXBk5qDkNCxqey9xAn6Pz0LtBxpiOnxe7XueUfUu65Azg5EDQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.3</title>
       <pubDate>Sat, 12 Dec 2026 20:20:43 +0000</pubDate>
       <sparkle:version>202612122017</sparkle:version>
