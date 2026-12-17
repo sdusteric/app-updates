@@ -6,6 +6,21 @@
     <description>Updates for reel</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.6</title>
+      <pubDate>Thu, 17 Dec 2026 00:34:46 +0000</pubDate>
+      <sparkle:version>202612170034</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Add user-triggered online subtitle search inside the Subtitles popover (OpenSubtitles and SubtitleCat, language filter pills, one-click download saved next to the video).</li>
+<li>Clean up the empty Subtitles popover layout and add a drag-and-drop hint.</li>
+<li>Deduplicate scanned external subtitle folders by device and inode.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/reel/releases/download/v0.1.6/Reel-0.1.6-202612170034.zip" length="8447879" type="application/octet-stream" sparkle:edSignature="p5guTjmtiv2dX5TCbpuy0GjV2pA6lQ+3IKTKEuWOupPAvDKU2YlP3DY3EE4gM87mnmbdrxa6Ynwg4up8S9xcAA=="/>
+    </item>
+    <item>
       <title>Version 0.1.5</title>
       <pubDate>Wed, 09 Dec 2026 08:42:03 +0000</pubDate>
       <sparkle:version>202612090841</sparkle:version>
