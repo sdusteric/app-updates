@@ -6,6 +6,22 @@
     <description>Updates for booth</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Thu, 17 Dec 2026 00:29:09 +0000</pubDate>
+      <sparkle:version>202612170028</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Guard transcript edit detection so tracks without full transcript coverage are not cut unexpectedly.</li>
+<li>Expand multi-take speaker track IDs in the Suggestions panel.</li>
+<li>Offset overlapping "Both talking" ruler badges clear of nearby marker flags in multitrack view.</li>
+<li>Clear Xcode 27.3 and Swift 6.4 compiler warnings.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/booth-v0.1.2-202612170028/Booth-0.1.2-202612170028.zip" length="6981087" type="application/octet-stream" sparkle:edSignature="Z9QmDsVeZpXr4bXO/6ip6tV20SErqJqSWVyKr9jDQ/F6qN8uplBTwSEkUcdyOpwbOUbf6sDsTena1rfWR/P3Dg=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Wed, 09 Dec 2026 05:09:11 +0000</pubDate>
       <sparkle:version>202612090508</sparkle:version>
