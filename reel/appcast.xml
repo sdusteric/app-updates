@@ -6,6 +6,21 @@
     <description>Updates for reel</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.7</title>
+      <pubDate>Fri, 18 Dec 2026 07:45:47 +0000</pubDate>
+      <sparkle:version>202612180745</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Faster video open across H.264, HEVC, VP9, and AV1 files by reading colour, HDR, and stream headers directly without software-decoding a probe frame.</li>
+<li>Faster 4K VP9 startup by overlapping hardware decode with tile verification.</li>
+<li>Lower playback CPU wakeups and fewer per-frame allocations during steady playback.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/reel/releases/download/v0.1.7/Reel-0.1.7-202612180745.zip" length="8465681" type="application/octet-stream" sparkle:edSignature="32oUI9IK7AgiY5/ihRLpAMkNjS8tgvxx+/SyZwBN44Wv/W6joXF4Sedoknj3341gfjg9ozRwSY7rcrWQ7ixwBQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.6</title>
       <pubDate>Thu, 17 Dec 2026 00:34:46 +0000</pubDate>
       <sparkle:version>202612170034</sparkle:version>
