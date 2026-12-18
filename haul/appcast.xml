@@ -6,6 +6,21 @@
     <description>Updates for haul</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.5</title>
+      <pubDate>Fri, 18 Dec 2026 08:08:26 +0000</pubDate>
+      <sparkle:version>202612180805</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Faster stream finder page setup and teardown by pipelining Chrome DevTools requests, sharing HTTP clients, and pruning completed non-candidate requests from memory.</li>
+<li>Safer direct downloads with atomic resume sidecar writes, non-blocking disk syncs, and fewer redundant disk flushes while stalled or waiting.</li>
+<li>Reduced idle disk writes in the download manager and faster local safety scans on multi-file downloads.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/haul-v0.1.5-202612180805/Haul-0.1.5-202612180805.zip" length="13742911" type="application/octet-stream" sparkle:edSignature="zlmYrgBjnfYtoEXqw3HHVYPjbIsZFaKHNyOKW/gzrG4ZB68dQGAKuaS0RmpiA+BYQsTw+S+eveEXsQey0iNjAA=="/>
+    </item>
+    <item>
       <title>Version 0.1.4</title>
       <pubDate>Thu, 17 Dec 2026 01:17:19 +0000</pubDate>
       <sparkle:version>202612170114</sparkle:version>
