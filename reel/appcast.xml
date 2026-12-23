@@ -6,6 +6,21 @@
     <description>Updates for reel</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.8</title>
+      <pubDate>Wed, 23 Dec 2026 08:44:24 +0000</pubDate>
+      <sparkle:version>202612230843</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Improve online subtitle search with release-first result titles, exact-file match badges, partial error reporting, and plain error messages.</li>
+<li>Add VoiceOver adjustable seek and volume controls, clickable empty-state file opening, and active-match scrolling in subtitle search.</li>
+<li>Honor Reduce Motion in progress rings and remove high-frequency symbol transition jitter on transport controls.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/reel/releases/download/v0.1.8/Reel-0.1.8-202612230843.zip" length="8478847" type="application/octet-stream" sparkle:edSignature="jlJ1p7BEXdRHIyfe2A6bL15vC4koy2/OeljBBiiEIiB+FSL2GZHHWdN9cxcGiOqoPwrE2Q+WCVVDrpvKcBe3AA=="/>
+    </item>
+    <item>
       <title>Version 0.1.7</title>
       <pubDate>Fri, 18 Dec 2026 07:45:47 +0000</pubDate>
       <sparkle:version>202612180745</sparkle:version>
