@@ -6,6 +6,21 @@
     <description>Updates for snap</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.4</title>
+      <pubDate>Wed, 23 Dec 2026 08:32:45 +0000</pubDate>
+      <sparkle:version>202612230832</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Add Cancel and Crop toolbar buttons, auto-commit active crops on export or tool switch, and support Cmd-+ and Cmd-- canvas zoom.</li>
+<li>Improve History navigation with arrow-key scrolling, focus handoff from search, loading and error retry states, and VoiceOver tile actions.</li>
+<li>Honor Reduce Motion in pin chrome, distinguish success and failure toasts with real async copy results, and clarify background, stitch, and OCR progress copy.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/still/releases/download/v0.2.4/Still-0.2.4-202612230832.zip" length="5146024" type="application/octet-stream" sparkle:edSignature="5VU88SN+hxUwJ/xFiqjB88vR6rxpEsmUbE2U2AywLB9ALPOs8io85dOf9x2BWFckEas344nbrTJYu2x1Inw2AA=="/>
+    </item>
+    <item>
       <title>Version 0.2.3</title>
       <pubDate>Wed, 09 Dec 2026 00:44:45 +0000</pubDate>
       <sparkle:version>202612090044</sparkle:version>
