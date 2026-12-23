@@ -6,6 +6,21 @@
     <description>Updates for booth</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.3</title>
+      <pubDate>Wed, 23 Dec 2026 08:40:27 +0000</pubDate>
+      <sparkle:version>202612230839</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Allow one-press recording from stopped and input-test states, surface banners and accurate hints in the teleprompter, and add transcript export support.</li>
+<li>Improve editor, export, and library recovery with Try Again and Show in Finder actions, WAV metadata guidance, dismissible banners, and Clear Search empty states.</li>
+<li>Honor Reduce Motion across switches, segmented controls, and recording transitions, and add accessibility labels across transport and export controls.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/booth-v0.1.3-202612230839/Booth-0.1.3-202612230839.zip" length="7081698" type="application/octet-stream" sparkle:edSignature="MF0ec5xJ+R3Q4MGb4qxv/M/DuyP1HEJPgx8/qDgIdj2SfZFiPemqQ7A+kSWjuYRvi46X/2Z1oyyaYbSaqmPdAw=="/>
+    </item>
+    <item>
       <title>Version 0.1.2</title>
       <pubDate>Thu, 17 Dec 2026 00:29:09 +0000</pubDate>
       <sparkle:version>202612170028</sparkle:version>
