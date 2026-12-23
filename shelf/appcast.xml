@@ -6,6 +6,21 @@
     <description>Updates for shelf</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.3</title>
+      <pubDate>Wed, 23 Dec 2026 08:30:33 +0000</pubDate>
+      <sparkle:version>202612230830</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Show waiting-install badges, "Quit &lt;App&gt; and Install Update", and "Later" controls while keeping quick actions available.</li>
+<li>Clear stale update outcomes when the panel reopens or an app build changes, and guard Return against stale search results.</li>
+<li>Add a visible "Search /" header button, compact shortcut rows, Recall index loading and retry states, hover feedback, and VoiceOver actions.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/shelf-v0.1.3-202612230830/Shelf-0.1.3-202612230830.zip" length="2295893" type="application/octet-stream" sparkle:edSignature="mAwTkYtJGPEzZlq/m69Bqd7KYx16GjpYeT+jAEGnooZqINh6t5sHlFVUSBbaEjMhleSrAZxBeC2S2x8SATzrBg=="/>
+    </item>
+    <item>
       <title>Version 0.1.2</title>
       <pubDate>Thu, 17 Dec 2026 00:23:00 +0000</pubDate>
       <sparkle:version>202612170022</sparkle:version>
