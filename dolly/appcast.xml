@@ -6,6 +6,21 @@
     <description>Updates for dolly</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.6</title>
+      <pubDate>Wed, 23 Dec 2026 08:34:41 +0000</pubDate>
+      <sparkle:version>202612230834</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Add timed privacy blur markers along the Video lane, next-blur navigation, scrollable takes sidebar, and a higher-contrast blur overlay.</li>
+<li>Keep failed TakeCard exports visible with a reason and Try Again button, add export progress VoiceOver, and confirm before discarding recordings longer than 10 seconds.</li>
+<li>Honor Reduce Motion across sidebar and export progress transitions, improve recording bar contrast and saving feedback, and refine Settings copy.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/dolly/releases/download/v0.1.6/Dolly-0.1.6-202612230834.zip" length="3199396" type="application/octet-stream" sparkle:edSignature="Yq5uc3nawnfUjjOGbAjqXmMx6OknHrCl36nW4nDF3UMoYvkoQNg0KGMvSCuM3suLKknqa+4e2qZdbPDXbagrDg=="/>
+    </item>
+    <item>
       <title>Version 0.1.5</title>
       <pubDate>Thu, 17 Dec 2026 00:30:58 +0000</pubDate>
       <sparkle:version>202612170030</sparkle:version>
