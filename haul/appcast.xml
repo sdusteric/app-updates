@@ -6,6 +6,21 @@
     <description>Updates for haul</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.6</title>
+      <pubDate>Thu, 24 Dec 2026 03:27:51 +0000</pubDate>
+      <sparkle:version>202612240325</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Hold green completion badges until local safety inspection finishes, add a distinct danger shield badge, and surface unsafe, caution, and checking states on season rows.</li>
+<li>Preserve natural spaced titles like "How to Encode AV1", "Why I Still Buy Blu-ray", and "Costa Rica in 4K HDR" while still cleaning release tags.</li>
+<li>Replace the 1-second finish tint and overshoot pop with a subtle 160 ms fade-in, add row and season icon tooltips, and clear stale checks for missing files on restart.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/app-updates/releases/download/haul-v0.1.6-202612240325/Haul-0.1.6-202612240325.zip" length="13759227" type="application/octet-stream" sparkle:edSignature="TY3nOL4JoSG/t3MwkSB5vTHgWj46AMarmvUo73UIY8nqXC1oGXrq0q2l2viT62o7vQvn+Bko9AiiItnbBHevBg=="/>
+    </item>
+    <item>
       <title>Version 0.1.5</title>
       <pubDate>Fri, 18 Dec 2026 08:08:26 +0000</pubDate>
       <sparkle:version>202612180805</sparkle:version>
