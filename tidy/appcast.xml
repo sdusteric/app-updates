@@ -6,6 +6,21 @@
     <description>Updates for tidy</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.5</title>
+      <pubDate>Thu, 24 Dec 2026 03:05:15 +0000</pubDate>
+      <sparkle:version>202612240304</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Keep duplicate copies trashed during a rescan hidden when scan results arrive and improve scan and cleanup performance.</li>
+<li>Keep keyboard focus stable on dialog Confirm buttons across the enter animation, and polish Checkup, Large Files, Duplicates, and Uninstaller dialogs and receipts.</li>
+<li>Refresh large-file dark and light offscreen verification baselines.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/sdusteric/tidy/releases/download/v0.1.5/Tidy-0.1.5-202612240304.zip" length="8753445" type="application/octet-stream" sparkle:edSignature="JtYd7keAlHuBVM2ieurFFSUYAOJ33u5MVbh+xKTKqdH3WwtKwX8KwWxnUQ3qDVQUuWj3e8Jfk50lCjfSZD+rBw=="/>
+    </item>
+    <item>
       <title>Version 0.1.4</title>
       <pubDate>Wed, 09 Dec 2026 00:50:10 +0000</pubDate>
       <sparkle:version>202612090047</sparkle:version>
